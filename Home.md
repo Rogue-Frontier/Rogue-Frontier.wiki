@@ -1,0 +1,1 @@
+TranscendenceRL is an ASCII-style real-time roguelike set in an alternate universe of *Transcendence*, a roguelike space-opera game by George Moromisato.
