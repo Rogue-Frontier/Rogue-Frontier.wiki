@@ -1,7 +1,7 @@
 # Law
 By arms law, civilian commodity weapons may not exceed a strict damage threshold of 20dps. Such weapons may resort to adopting strong tamper protection to prevent aftermarket enhancements from breaching that threshold. Any weapon stronger than 20 dps is labeled "Military" and requires a military membership to acquire. To enforce a power dynamic between civilian and military bodies, the minimum legal dps of a military weapon should be 30 dps.
 
-Rumors abound that arms manufacturers secretly sell their products at deeply discounted prices to enemy combatants in order to ensure a monetary "arms race" between law enforcement and outlaw forces.
+Rumors abound that arms manufacturers secretly sell their products at deeply discounted prices to enemy combatants in order to ensure a monetary "arms race" between law enforcement and outlaw forces. Of course, this is illegal, but because the law does not have direct control over the arms manufacturers (which have their own standing militias), such activities are inevitable. Although this speaks volumes about the actual role of government, such a topic is legally prohibited from being covered on this wiki page.
 
 # Economics
 The average price of weaponry tends to be 100x greater than that of regular commodities.
