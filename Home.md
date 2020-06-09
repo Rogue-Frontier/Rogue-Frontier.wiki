@@ -1,1 +1,3 @@
-TranscendenceRL is an ASCII-style real-time roguelike set in an alternate universe of *Transcendence*, a roguelike space-opera game by George Moromisato.
+_In the breathless vastness of space, the concepts of laws and outlaws are taken to the extreme. Astronomical distances reveal the new limitations of communication and undermine the idea of authority as the chains of command are stretched thin. The boldness of the adventurous many bring forth a kind of expansion never before seen by any nation, and new societies form while old civilizations struggle to keep up. Eventually, sovereignty falls apart, leaving only the rugged rogues and the military dictators in power. In the Rogue Frontier, freedom and security become two different extremes. But in the end, they are one._
+
+TranscendenceRL is an ASCII-style real-time roguelike set in an alternate universe of *Transcendence*, the roguelike space-opera game by George Moromisato.
