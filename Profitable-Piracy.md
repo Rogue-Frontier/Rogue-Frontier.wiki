@@ -1,0 +1,1 @@
+ In *Transcendence*, most friendly ships come up empty. Except for fuel, the ships don't carry many items that would be considered useful for the average civilian ship.
