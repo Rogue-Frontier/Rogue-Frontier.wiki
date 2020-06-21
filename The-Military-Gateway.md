@@ -12,3 +12,6 @@ The price curve for military weapons should be twice as harsh as the price curve
 Further away from the starting system, civilization becomes further entrenched into total war. At some point, it should be extremely difficult for the player to advance further without acquiring a new military-grade version of their starting ship. All military shipgrades will have the capability to fire multiple weapons at once - only approved military devices may be installed on them.
 
 When the player makes this transition, military-level enemies that spawn in low-level systems will become much more aggressive.
+
+# Exiting the Military
+Those who join the military are bound to it for life. The only exit is via desertion or death. And those who desert become enemies of the state. At some point, a player who joins the military will have to escape it to reach the objective.
