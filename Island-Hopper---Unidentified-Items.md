@@ -1,0 +1,1 @@
+When the player finds an item type for the first time, we do a knowledge roll to determine whether the player already knows the item type. If the roll succeeds, we announce the item name to the player. When looking at an unidentified item, the player sees the unidentified name.
