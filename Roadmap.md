@@ -1,19 +1,39 @@
 # TranscendenceRL: Rogue Frontier
 - [x] Fix the x=0, y=0 bug: Round numbers towards negative infinity
 - [x] Stars
-  - [ ] Effects
-  - [ ] Gravity
-  - [ ] Solar wind
-  - [ ] Starlight cannon
+  - [ ] Effects (?)
+  - [ ] Gravity (?)
+  - [ ] Solar wind (?)
+  - [ ] Starlight cannon (?)
+  - [ ] Solar panel arrays (?)
+- [ ] Asteroid fields
+  - [ ] Asteroids
+- [ ] Nebula
+  - [ ] Slow down entities
+  - [ ] Separate "environment" layer with no update / active-check
 - [x] Planets
   - [ ] Textures
   - [ ] Landing (Star Control 2)?
 - [ ] Story
   - [ ] Daughters of the Orator
-    - [ ] Benedict story arc
-    - [ ] Backstory of the Orator
+    - [ ] Benedict arc
+    - [ ] Introduction of The Orator
+    - [ ] Introduction of The Dictator
+    - [ ] Introduction of The Rhetor (Rioter)
+    - [ ] Introduction of The Mentor (Illuminator)
   - [ ] Orion Warlords downfall arc
-  - [ ] Hostile Escalation arc
+  - [ ] Hostile escalation arc
+- [ ] Orator powers
+  - [x] Silence
+  - [ ] Listen (discovers far away stations)
+  - [ ] Need more powers
+- [ ] Autopilot
+- [ ] The United Constellation
+  - [ ] Starhome Orion
+  - [ ] Conflicts between the stations
+- [ ] Star systems
+  - [ ] Set pieces
+  - [ ] Few large systems with significant story content
 - [ ] Rogue Frontier
 - [ ] Military Gateway
 - [ ] Inter-system travel (based on Star Control 2)?
