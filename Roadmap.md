@@ -28,8 +28,13 @@
   - [ ] Listen (discovers far away stations)
   - [ ] Need more powers
 - [ ] Autopilot
+- [ ] Daughters of the Orator
+  - [x] First station
+    - [x] Station hero image
+    - [ ] Benedict portrait
 - [ ] The United Constellation
   - [ ] Starhome Orion
+    - [ ] Station ring
   - [ ] Conflicts between the stations
 - [ ] Star systems
   - [ ] Set pieces
