@@ -33,14 +33,18 @@
   - [ ] Conflicts between the stations
 - [ ] Star systems
   - [ ] Set pieces
-  - [ ] Few large systems with significant story content
+  - [ ] One large system with all the story content (?)
+  - [ ] Few large systems with significant story content (?)
+  - [ ] Inter-system travel (based on Star Control 2) (?)
+  - [ ] Fast travel (?)
 - [ ] Rogue Frontier
 - [ ] Military Gateway
-- [ ] Inter-system travel (based on Star Control 2)?
-  - [ ] Fast travel?
+- [ ] Midgame
+- [ ] Lategame
 - [ ] Ending
   - [ ] Invasion of the GALASCII
 
+- [ ] Self-contained "vertical slice" demo
 
 # Island Hopper
 - [ ] Fluid Automata (Water)
