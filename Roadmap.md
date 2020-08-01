@@ -56,4 +56,4 @@
 - [ ] Terrain construction
 - [ ] Melee attacks
 - [ ] Unidentified items
-- [ ]Enemy AI that explores, approaches weapons, keeps distance from player, and fires
+- [ ] Enemy AI that explores, approaches weapons, keeps distance from player, and fires
