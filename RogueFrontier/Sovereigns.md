@@ -1,1 +1,20 @@
 # Sovereigns
+
+# The United Constellation
+
+# The Constellation Fleet
+
+# The Orion Warlords
+The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to spy on Constellation citizens, accompanied by a fear campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives became a network of violent warlords
+
+Orion Warlords are known for their special bow-like weapons, which usually build up charge in capacitors. A fully charged Orion Bolter can fire a fast strong projectile, while an uncharged Orion Bolter fires a weak, slow projectile.
+
+# TNR
+Nobody knows what the TNR actually stands for, but people of the Constellation know them by several names, such as The New Robots, The Narci Regime, and The Neural Reckoning. Due to their secretive nature, not much is known about the TNR's membership. But a few successful investigations by Constellation Fleet have concluded that each TNR member is marked with a physical trait that one can easily notice given X-ray technology: At least half of the brain is permanently gone, replaced with electronic weaponry.
+
+The embedded device of a TNR brain is capable of hacking into devices and discharging electrical blasts. A face-to-face altercation involving these weapons could be deadly. However, they serve no cognitive or intellectual purpose. Given the primitive stage of cyborg medicine and the extreme danger posed by crude-level cyborg surgery, TNR maintains relatively small numbers. However, TNR remains highly zealous and hence aggressive.
+
+# ERRORists
+During an unnamed historical event, several nuclear bombs were dropped onto the surface of Mars from orbit. Many inhabitants died from radiation poisoning. The planet was declared completely uninhabited and also absolutely uninhabitable. But are those who survived and passed on highly mutated genomes to the next generation. Eventually, a new faction arised whose people had a modest resilience to radiation. However, no other civilization would recognize the faction. Offended by the widespread treatment of unpersonhood, they vowed to irradiate those who had irradiated them before. They came to be known as ERRORists.
+
+ERRORists carry various radiation-based weapons that slowly kill over time. Their most well-known weapon is a cannon that blasts clouds of radioactive Martian sand. Although this weapon is seriously impractical in real combat, the ERRORists believe in its power regardless.
