@@ -4,7 +4,7 @@ In the universe of TranscendenceRL, there are four supernatural beings known as 
 - The Mentor
 - The Rhetor
 
-None of the Voices align themselves to a particular goal. However, decades of human history and mythology have formed popular contemporary beliefs about the Voices.
+None of the Voices align themselves to a particular goal. Decades of human history and mythology have formed popular contemporary beliefs about the Voices.
 
 # The Orator
 > RAISE YOUR VOICE
@@ -33,7 +33,9 @@ The Dictator is a being who lends His voice to those who wish for others to list
 # The Mentor
 > EVERYONE MUST LEARN
 
+The Rhetor is an rationally-aligned being.
 
 # The Rhetor
 > BELIEVE WHAT YOU WANT; I DON'T CARE
 
+The Rhetor is an irrationally-aligned being.
