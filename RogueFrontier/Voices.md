@@ -8,6 +8,7 @@ None of the Voices align themselves to a particular goal. However, decades of hu
 
 # The Orator
 > RAISE YOUR VOICE
+
 The Orator is a being who lends His voice to those who wish to speak. Whoever desires to be uplifted shall be uplifted by The Orator... *if they are willing to listen.*
 
 ## Powers
@@ -18,6 +19,7 @@ The Orator is a being who lends His voice to those who wish to speak. Whoever de
 
 # The Dictator
 > SILENCE THEM
+
 The Dictator is a being who lends His voice to those who wish for others to listen. Whoever desires to be protected shall be protected by The Dictator... *if they are willing to yell.*
 
 ## Powers
