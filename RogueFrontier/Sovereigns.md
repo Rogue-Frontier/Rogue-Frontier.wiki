@@ -12,7 +12,7 @@ The Beowulf Club is a paramilitary organization of people who fly combat-oriente
 
 Like the Constellation Fleet, the Beowulf Club almost completely rejects any belief in Magical Bullshit such as The Orator.
 
-In an unnamed incident, several Baywolves kidnapped, tortured, and mutilated several people who were relatives of Martian people (who later came to be known as ERRORists). They framed their actions as "secular retribution."
+In an unnamed incident, a gang of Baywolves kidnapped, tortured, and mutilated several people who were relatives of Martian people (who later came to be known as ERRORists). They framed their actions as "secular retribution."
 
 # The Orion Warlords
 The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to carry out a false flag terrorism campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives formed a network of real terrorists.
