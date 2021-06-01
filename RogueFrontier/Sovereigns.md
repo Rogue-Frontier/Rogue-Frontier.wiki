@@ -1,13 +1,22 @@
-# Sovereigns
-
 # The United Constellation
 
+
 # The Constellation Fleet
+The purpose of the Constellation Fleet is to seek and destroy anything that the Constellation designates as an enemy. Those who join the Constellation Fleet must pledge full undying allegiance to the Fleet.
+
+# The Daughters of the Orator
+The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives.
+
+# Beowulf Club
+The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They fight anything that threatens them and see their actions as justified. They like to exchange high-power weapons outside of the law. Entry into the Beowulf Club requires passing an initiation test; failing this test leads to death.
 
 # The Orion Warlords
-The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to spy on Constellation citizens, accompanied by a fear campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives became a network of violent warlords
+The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to spy on Constellation citizens, accompanied by a fear campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives became a network of violent warlords.
 
 Orion Warlords are known for their special bow-like weapons, which usually build up charge in capacitors. A fully charged Orion Bolter can fire a fast strong projectile, while an uncharged Orion Bolter fires a weak, slow projectile.
+
+# Iron Pirates
+The Iron Pirates hunt down poorly armed freighters.
 
 # TNR
 Nobody knows what the TNR actually stands for, but people of the Constellation know them by several names, such as The New Robots, The Narci Regime, and The Neural Reckoning. Due to their secretive nature, not much is known about the TNR's membership. But a few successful investigations by Constellation Fleet have concluded that each TNR member is marked with a physical trait that one can easily notice given X-ray technology: At least half of the brain is permanently gone, replaced with electronic weaponry.
