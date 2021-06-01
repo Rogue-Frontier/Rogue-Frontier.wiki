@@ -8,10 +8,14 @@ The purpose of the Constellation Fleet is to seek and destroy anything that the 
 The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives.
 
 # Beowulf Club
-The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They fight anything that threatens them and see their actions as justified. They like to exchange high-power weapons outside of the law. Entry into the Beowulf Club requires passing an initiation test; failing this test leads to death.
+The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Members of the Beowulf Club are known as Baywolves. Entry into the Beowulf Club requires passing an initiation test; failing this test leads to death.
+
+Like the Constellation Fleet, the Beowulf Club almost completely rejects any belief in Magical Bullshit such as The Orator.
+
+In an unnamed incident, several Baywolves kidnapped, tortured, and mutilated several people who were relatives of Martian people (who later came to be known as ERRORists). They framed their actions as "secular retribution."
 
 # The Orion Warlords
-The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to spy on Constellation citizens, accompanied by a fear campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives became a network of violent warlords.
+The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to carry out a false flag terrorism campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives formed a network of real terrorists.
 
 Orion Warlords are known for their special bow-like weapons, which usually build up charge in capacitors. A fully charged Orion Bolter can fire a fast strong projectile, while an uncharged Orion Bolter fires a weak, slow projectile.
 
