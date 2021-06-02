@@ -5,14 +5,14 @@
 The purpose of the Constellation Fleet is to seek and destroy anything that the Constellation designates as an enemy. Those who join the Constellation Fleet must pledge full undying allegiance to the Fleet.
 
 # The Daughters of the Orator
-The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives.
+The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives. Daughters Outposts have several Silence Rooms where one can hear mysterious whispers while surrounded in absolute silence.
 
 # Beowulf Club
 The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Members of the Beowulf Club are known as Baywolves. Entry into the Beowulf Club requires passing an initiation test; failing this test leads to death.
 
 Like the Constellation Fleet, the Beowulf Club almost completely rejects any belief in Magical Bullshit such as The Orator.
 
-In an unnamed incident, a gang of Baywolves kidnapped, tortured, and mutilated several people who were relatives of Martian people (who later came to be known as ERRORists). They framed their actions as "secular retribution."
+In an unnamed incident, a gang of Baywolves kidnapped and tortured several people who were relatives of Martian people (who later came to be known as ERRORists). Of course, they framed their own actions as "retribution."
 
 # The Orion Warlords
 The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to carry out a false flag terrorism campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives formed a network of real terrorists.
