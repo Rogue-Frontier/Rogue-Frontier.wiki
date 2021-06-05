@@ -1,5 +1,5 @@
 # Engine
-
+Transcendence Rogue Frontier contains at least 16,000 lines of code. Much of this code implements world, movement, combat, and UI mechanics.
 
 ## .NET 5.0
 .NET 5.0 is a cross-platform runtime that allows us to build cross-platform applications
@@ -22,7 +22,7 @@ The `World` keeps track of all active game objects.
 We want to avoid modifying the entity/effect/event sets in the middle of an update. We keep `added` and `removed` sets which we use to update the entity/effect/event sets after each update. We also remove objects that are no longer `active`. Objects should call the appropriate `Add` and `Remove` functions if they must manually remove other objects from the world (e.g. without setting `active` to false).
 
 ## BaseShip
-The BaseShip is a structure that contains systems and logic common to both PlayerShip and AIShip. This includes basic movement, damage, and destruction mechanics.
+The BaseShip is a structure that contains systems and logic common to both PlayerShip and AIShip. This includes basic movement, damage, and destruction mechanics. The BaseShip also holds hooks for events like Damaged and Destroyed.
 
 ### EnergySystem
 The `EnergySystem` handles fuel mechanics for the player. `EnergySystem` requires access to the ship's `DeviceSystem` to calculate power usage and update Reactor energy usage.
@@ -40,9 +40,13 @@ The `EnergySystem` handles fuel mechanics for the player. `EnergySystem` require
 `LayeredArmorSystem` implements a simple system of armor segments. Each armor segment has an HP counter. Damage is first applied to the topmost armor segment, then overflows to the next armor segment until all of it is absorbed. Objects get destroyed upon all armor segments reaching 0 HP.
 
 ## IShip
-The `IShip` interface determines the visible methods shared by both `PlayerShip` and `AIShip`
+The `IShip` interface determines the visible methods shared by both `PlayerShip` and `AIShip`. Noted: We may want to consolidate `PlayerShip` and `AIShip` into a single class, with differentiating behaviors implemented entirely via `Controller`.
 
 ## PlayerShip 
+`PlayerShip` implements logic for the player-controlled ship.
+
+### Player
+`Player` holds information specific to the *player character*, including name, genome, and money. We should also keep known station information here. The `PlayerShip` currently does not run on `Controller`, so consider the `Player` as the `Controller` equivalent for now.
 
 ## AISHip
 `AIShip` implements behaviors for AI-controlled ships.
@@ -51,7 +55,7 @@ The `IShip` interface determines the visible methods shared by both `PlayerShip`
 The `IOrder` interface determines the visible methods for `AIShip` behavior modules. We call `Update(IShip owner)` to implement the behavior. Note that we pass in the owner because an order could be shared by multiple ships, and that orders are not exclusive to `AIShip` (e.g. we can control `PlayerShip` behavior)
 
 #### Controller
-The `Controller` is the main `IOrder` that runs on the ship. `Controller` manages special `AIShip` behaviors and sub-orders.
+The `Controller` is the main `IOrder` that runs on the ship. `Controller` manages special ship behaviors and sub-orders.
 
 #### Orders
 We implement a variety of orders that any ship may perform. Some are composite orders.
