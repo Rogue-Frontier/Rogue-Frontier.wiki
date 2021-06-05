@@ -8,7 +8,8 @@
   - [X] Grenade launcher
 - [ ] Terrain destruction with item drops
   - [ ] Digging trenches
-- [ ] Terrain construction
+- [ ] Buildings
+- [ ] Trees
 - [ ] Melee attacks
 - [ ] Unidentified items
 - [X] Enemy AI that explores, approaches weapons, keeps distance from player, and fires

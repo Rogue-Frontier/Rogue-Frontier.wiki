@@ -17,6 +17,8 @@ Rogue Frontier is a text-based game - both aesthetically and narratively. Rogue 
 - Sanity and insanity
 - Humanity and inhumanity
 
+We strive to write what has not been written before.
+
 Most importantly of all, we strive to be *unique*.
 
 # Mechanics
