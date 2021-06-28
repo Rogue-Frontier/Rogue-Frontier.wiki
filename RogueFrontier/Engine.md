@@ -1,10 +1,13 @@
 # Engine
 Transcendence Rogue Frontier contains at least 16,000 lines of code. Much of this code implements world, movement, combat, and UI mechanics.
 
+# Libraries
 ## .NET 5.0
 .NET 5.0 is a cross-platform runtime that allows us to build cross-platform applications
+
 ## MonoGame
 MonoGame is a framework on which SadConsole runs.
+
 ## SadConsole
 SadConsole is a tile rendering engine.
 
@@ -16,6 +19,19 @@ A console may call `ProcessKeyboard` or `ProcessMouse` on another console to han
 
 By default, a Console holds `Children` elements provided by the SadConsole library and placed by the programmer. To implement game-specific code, we usually subclass `Console` and override `Update` and `Render` functions. To separate logic from graphics, we use `Update` for game logic only and `Render` for graphics only.
 
+# Design
+## Composition over Inheritance
+We strongly follow the principle Composition over Inheritance.
+- Graphics classes (e.g. the menus and displays which drive SadConsole) may inherit from Console
+- All other classes may not use inheritance.
+- Common behaviors should be split into separate modules.
+
+## Modularity
+We follow the principle of modular design. Groups of functions that address a common task go into their own modules.
+
+## Serialization
+To enable serialization, we must avoid using lambda functions at all costs. Instead, we encapsulate functions into container classes. For the most part, we keep most class members public for easy, automatic serialization.
+# Classes
 ## World
 The `World` keeps track of all active game objects.
 
