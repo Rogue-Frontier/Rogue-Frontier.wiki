@@ -8,7 +8,7 @@ The purpose of the Constellation Fleet is to seek and destroy anything that the 
 The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives. Daughters Outposts have several Silence Rooms where one can hear mysterious whispers while surrounded in absolute silence.
 
 # Beowulf Club
-The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Members of the Beowulf Club are known as Baywolves. Entry into the Beowulf Club requires passing an initiation test; failing this test leads to death.
+The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary - some of them are Fleet officers who believe the Fleet is "too stupid to get jack shit done." Members of the Beowulf Club are known as Baywolves. Entry into the Beowulf Club requires passing an initiation test.
 
 Like the Constellation Fleet, the Beowulf Club almost completely rejects any belief in Magical Bullshit such as The Orator.
 
