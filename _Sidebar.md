@@ -1,4 +1,5 @@
 # Rogue Frontier
+- [Durability](Durability)
 - [Energy](Energy)
 - [Item](Item)
 - [Profitable Piracy](Profitable-Piracy)
