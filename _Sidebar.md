@@ -1,9 +1,9 @@
 # Rogue Frontier
-- [Energy](Energy.md)
-- [Item](Item.md)
-- [Profitable Piracy](Profitable-Piracy.md)
-- [Roadmap](Roadmap.md)
-- [Sovereigns](Sovereigns.md)
+- [Energy](Energy)
+- [Item](Item)
+- [Profitable Piracy](Profitable-Piracy)
+- [Roadmap](Roadmap)
+- [Sovereigns](Sovereigns)
 
-- [The Rogue Frontier](The-Rogue-Frontier.md)
-- [The Military Gateway](The-Military-Gateway.md)
+- [The Rogue Frontier](The-Rogue-Frontier)
+- [The Military Gateway](The-Military-Gateway)
