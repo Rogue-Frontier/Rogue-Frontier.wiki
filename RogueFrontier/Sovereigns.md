@@ -1,36 +1,38 @@
 # The United Constellation
+The Constellation is a loose federation of large city-stations.
 
+# Yacht Club
+The "Yacht Club" is the customer rewards program of Amethyst, Inc (the Apple of starships). Members get discounts on purchases of various products from Amethyst, Inc. Amethyst Stores show up near other stations.
+
+# Beowulf Club
+The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft (particularly the Beowulf-class and Ulysses-class). They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Entry into the Beowulf Club requires passing an initiation test.
+
+# Wagoners' Club
+The Wagoners' Club serves those who fly freighters such as the Clark-class transport.
 
 # The Constellation Fleet
 The purpose of the Constellation Fleet is to seek and destroy anything that the Constellation designates as an enemy. Those who join the Constellation Fleet must pledge full undying allegiance to the Fleet.
 
 # The Daughters of the Orator
-The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Galactic Core. Due to the profound psychological effect of being called by The Orator, those who live at Daughters Outposts tend to prefer very quiet lives. Daughters Outposts have several Silence Rooms where one can hear mysterious whispers while surrounded in absolute silence.
-
-# Beowulf Club
-The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft. They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary - some of them are Fleet officers who believe the Fleet is "too stupid to get jack shit done." Members of the Beowulf Club are known as Baywolves. Entry into the Beowulf Club requires passing an initiation test.
-
-Like the Constellation Fleet, the Beowulf Club almost completely rejects any belief in Magical Bullshit such as The Orator.
-
-In an unnamed incident, a gang of Baywolves kidnapped and tortured several people who were relatives of Martian people (who later came to be known as ERRORists). Of course, they framed their own actions as "retribution."
+The Daughters of the Orator are a community of those who have received The Orator’s call but refused to leave for the Celestial Center, believing that they could find the answer without venturing into an active war zone. Those who live at Daughters Outposts tend to prefer very quiet lives. Daughters Outposts have several Silence Rooms where one can hear mysterious whispers while surrounded in silence.
 
 # The Orion Warlords
-The Operation of Reconnaissance Instituted by Other Name (ORION) was a covert program to carry out a false flag terrorism campaign intended to boost weapons sales. However, the defection of a high-level special agent known as Willias Sulphin led to a schism within the operation, and a large cohort of operatives formed a network of real terrorists.
-
 Orion Warlords are known for their special bow-like weapons, which usually build up charge in capacitors. A fully charged Orion Bolter can fire a fast strong projectile, while an uncharged Orion Bolter fires a weak, slow projectile.
 
 # Iron Pirates
-The Iron Pirates hunt down poorly armed freighters.
+The Iron Pirates hunt down poorly armed freighters. The Blockade-glass gunboat attacks with the Iron Driver (close-range kinetic weapon) while the Embargo-class missileship attacks with the Iron Cannon (kinetic missiles)
+
+# Royal Shade
+The Royal Shade is a high-tech criminal organization. Their main ship, the Royal Guard, features the Dark cannon (high-velocity kinetic weapon) and the Thorn missile system (which mounts laser turrets on warheads).
 
 # NRobots
-NRobots are cyborgs with an extremely high degree of self-absorption. Due to their secretive nature, not much is known about NRobot membership. But a few successful investigations by Constellation Fleet have concluded that each NRobot is marked with a physical trait that one can easily notice given X-ray technology: At least half of the brain is permanently gone, replaced with electronic weaponry.
+NRobots are who strongly believe in perfection of the self via augmentation with advanced weaponry. At least half of the average NRobot's brain is permanently replaced with electronics. The NRobot's embedded weapon is capable of launching cyberattacks and discharging electrical blasts on command. A face-to-face altercation involving the weapon could be deadly. Given the unreliable state of robotic medicine and the extreme danger posed by crude-level cyborg surgery, NRobots live in relatively small groups.
 
-The embedded device of a NRobot brain is capable of hacking into devices and discharging electrical blasts. A face-to-face altercation involving these weapons could be deadly. However, they serve no cognitive or intellectual purpose. Given the primitive stage of cyborg medicine and the extreme danger posed by crude-level cyborg surgery, NRobots maintain relatively small numbers. However, they remain highly zealous and hence aggressive.
+The Flawless-class gunship uses an EMP cannon (which can paralyze ships), Shining Armor plate (which partially regenerates in response to damage), and a DEFLECT Device (which hijacks tracking missiles and returns them to sender).
 
-# OBSOL
-The OBSOL is a hyperaggressive offshoot of NRobots who believe in the absolute supremacy of circuitry over flesh. They target Old Humans with high-powered electrical blasts.
+# Errorists
+Errorists are descendants of those who survived a Martian nuclear detonation. They seek to irradiate those who had irradiated them before. Errorists use makeshift radiation-based weapons. The Toxin-class raider fires clouds of radioactive sand, while the Mutant-class fighter fires armor-melting radioactive sludge.
 
-# ERRORists
-During an unnamed historical event, several nuclear bombs were dropped onto the surface of Mars from orbit. Many inhabitants died from radiation poisoning. The planet was declared completely uninhabited and also absolutely uninhabitable. But are those who survived and passed on highly mutated genomes to the next generation. Eventually, a new faction arised whose people had a modest resilience to radiation. However, no other civilization would recognize the faction. Offended by the widespread treatment of unpersonhood, they vowed to irradiate those who had irradiated them before. They came to be known as ERRORists.
+# Silentians
 
-ERRORists carry various radiation-based weapons that slowly kill over time. Their most well-known weapon is a cannon that blasts clouds of radioactive Martian sand. Although this weapon is seriously impractical in real combat, the ERRORists believe in its power regardless.
+## Quietus
