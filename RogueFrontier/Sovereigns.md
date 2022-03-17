@@ -7,8 +7,8 @@ The "Yacht Club" is the customer rewards program of Amethyst, Inc (the Apple of 
 # Beowulf Club
 The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft (particularly the Beowulf-class and Ulysses-class). They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Entry into the Beowulf Club requires passing an initiation test.
 
-# Wagoners' Club
-The Wagoners' Club serves those who fly freighters such as the Clark-class transport.
+# Campers Collective
+The Campers Collective provides Tinker services / survival supplies for freighter pilots
 
 # The Constellation Fleet
 The purpose of the Constellation Fleet is to seek and destroy anything that the Constellation designates as an enemy. Those who join the Constellation Fleet must pledge full undying allegiance to the Fleet.
