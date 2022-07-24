@@ -1,8 +1,12 @@
 # The United Constellation
 The Constellation is a loose federation of large city-stations.
 
-# Yacht Club
-The "Yacht Club" is the customer rewards program of Amethyst, Inc (the Apple of starships). Members get discounts on purchases of various products from Amethyst, Inc. Amethyst Stores show up near other stations.
+# Amethyst, Inc
+Amethyst, Inc is a high-tech company that sells expensive starships and gear. As a parody of tech startups, Amethyst, Inc. can be described as the Apple, Inc. of starships. The corporation has a vaguely spiritual vibe and the founder may or may not possess godly powers.
+
+The Amethyst Club is the customer rewards program of Amethyst, Inc. Members get discounts on purchases of various products from Amethyst, Inc. Amethyst Stores show up near other stations.
+
+## 
 
 # Beowulf Club
 The Beowulf Club is a paramilitary organization of people who fly combat-oriented spacecraft (particularly the Beowulf-class and Ulysses-class). They like to exchange high-power weapons outside of the law. Above all else, they believe in delivering justice via any means necessary. Entry into the Beowulf Club requires passing an initiation test.
@@ -19,6 +23,9 @@ The Daughters of the Orator are a community of those who have received The Orato
 # The Orion Warlords
 Orion Warlords are known for their special bow-like weapons, which usually build up charge in capacitors. A fully charged Orion Bolter can fire a fast strong projectile, while an uncharged Orion Bolter fires a weak, slow projectile.
 
+## Arnold Kirvantos
+Arnold is the leader of the Orion Warlords.
+
 # Iron Pirates
 The Iron Pirates hunt down poorly armed freighters. The Blockade-glass gunboat attacks with the Iron Driver (close-range kinetic weapon) while the Embargo-class missileship attacks with the Iron Cannon (kinetic missiles)
 
@@ -34,5 +41,7 @@ The Flawless-class gunship uses an EMP cannon (which can paralyze ships), Shinin
 Errorists are descendants of those who survived a Martian nuclear detonation. They seek to irradiate those who had irradiated them before. Errorists use makeshift radiation-based weapons. The Toxin-class raider fires clouds of radioactive sand, while the Mutant-class fighter fires armor-melting radioactive sludge.
 
 # Silentians
+The Silentians are violent followers of The Dictator.
 
 ## Quietus
+The Quietus is the leader of the Silentians.
