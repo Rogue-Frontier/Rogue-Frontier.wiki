@@ -1,0 +1,1 @@
+There is a long-standing feud between Amethyst, Inc and the Royal Shade. The CEO of Amethyst, Inc believes himself to be a living god. However, his company owes a certain kind of *debt* to the Royal Shade.
